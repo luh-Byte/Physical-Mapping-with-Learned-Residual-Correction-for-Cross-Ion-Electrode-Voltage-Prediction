@@ -1,0 +1,13 @@
+{
+  "backbone": "m3gnet",
+  "pairs": "data/eform/battery_endpoint_pairs_eform.jsonl",
+  "endpoint_jsonl": "data/eform/endpoint_structures.jsonl",
+  "out_dir": "runs/m3gnet/native_energy_reconstruct_eform",
+  "energy_cache": "data/m3gnet/endpoint_native_energy_eform.npz",
+  "energy_kind": "formation_energy_per_atom",
+  "ion_reference_source": "mp_entry",
+  "official_root": "external/matgl",
+  "model_name": "materialyze/M3GNet-Eform-MP-2018.6.1",
+  "model_path": "external/m3gnet/pretrained/M3GNet-Eform-MP-2018.6.1",
+  "device": "cuda"
+}

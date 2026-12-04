@@ -1,0 +1,15 @@
+{
+  "repo_dir": "external/cai_mha_resnet",
+  "data_csv": null,
+  "seeds": "1,2,3,4,5",
+  "epochs": 1000,
+  "batch_size": 512,
+  "lr": 0.005,
+  "train_size": 0.9003,
+  "device": "cuda",
+  "out_dir": "outputs/descriptor_baselines/cai_reproduction_random_split_no_target_derived",
+  "progress_log_interval": 10,
+  "eval_interval": 1,
+  "reporting_mode": "best_observed",
+  "drop_target_derived_fields": true
+}

@@ -1,0 +1,47 @@
+{
+  "pairs": "data/eform/battery_endpoint_pairs_eform.jsonl",
+  "endpoint_jsonl": "data/eform/endpoint_structures.jsonl",
+  "out_dir": "outputs/descriptor_baselines/cai_mha_resnet_no_target_derived_strict_matrix",
+  "model_name": "cai_mha_resnet",
+  "feature_mode": "cai_strict_basic",
+  "target": "average_voltage",
+  "target_transform": "identity",
+  "epochs": 1000,
+  "patience": 1000,
+  "batch_size": 512,
+  "lr": 0.005,
+  "weight_decay": 0.0001,
+  "device": "cuda",
+  "progress_log_interval": 100,
+  "reporting_mode": "best_observed",
+  "drop_target_derived_fields": true,
+  "model_kwargs": {
+    "embed_dim": 512,
+    "num_heads": 8,
+    "ff_dim": 2048,
+    "res_blocks": 3,
+    "dropout": 0.1
+  },
+  "split_specs": [
+    {
+      "split_name": "group_formula",
+      "folds_json": "runs/crystalformer/residual_correction/group_formula_5fold/average_voltage/splits/group_formula_folds.json"
+    },
+    {
+      "split_name": "endpoint_disjoint",
+      "folds_json": "runs/crystalformer/residual_correction/endpoint_disjoint_5fold/average_voltage/splits/endpoint_disjoint_folds.json"
+    },
+    {
+      "split_name": "framework_disjoint",
+      "folds_json": "runs/crystalformer/residual_correction/framework_disjoint_5fold/average_voltage/splits/framework_disjoint_folds.json"
+    },
+    {
+      "split_name": "chemsys_disjoint",
+      "folds_json": "runs/crystalformer/residual_correction/chemsys_disjoint_5fold/average_voltage/splits/chemsys_disjoint_folds.json"
+    },
+    {
+      "split_name": "leave_one_ion_out",
+      "folds_json": "runs/crystalformer/residual_correction/leave_one_ion_out/average_voltage/splits/leave_one_ion_out_folds.json"
+    }
+  ]
+}

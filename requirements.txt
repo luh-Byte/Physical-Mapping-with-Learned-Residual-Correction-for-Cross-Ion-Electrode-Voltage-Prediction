@@ -1,0 +1,26 @@
+# Core runtime dependencies
+mp-api
+numpy
+pandas
+pyarrow
+pydantic
+pymatgen
+rich
+scikit-learn
+scipy
+tqdm
+matplotlib
+torch==2.2.2
+
+# PyG stack: torch-sparse / torch-scatter wheels must match the installed
+# torch and CUDA build. Install them from the PyG wheel index (see README),
+# not necessarily from plain pip.
+torch-geometric
+torch-sparse
+torch-scatter
+
+# Optional backbone extras (install only for the backbones you run):
+#   ALIGNN:        alignn dgl jarvis-tools requests
+#   M3GNet/MatGL:  matgl dgl huggingface-hub
+#   Matformer:     jarvis-tools pydantic-settings
+#   CHGNet:        chgnet

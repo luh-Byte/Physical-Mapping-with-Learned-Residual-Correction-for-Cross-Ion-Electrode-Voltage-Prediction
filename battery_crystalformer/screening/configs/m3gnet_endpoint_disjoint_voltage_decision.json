@@ -1,0 +1,17 @@
+{
+  "pairs": "data/eform/battery_endpoint_pairs_eform.jsonl",
+  "embeddings": "data/m3gnet/endpoint_embeddings.npz",
+  "energy_cache": "data/m3gnet/endpoint_native_energy_eform.npz",
+  "folds_json": "runs/m3gnet/residual_correction/endpoint_disjoint_5fold/average_voltage/splits/endpoint_disjoint_folds.json",
+  "direct_run_dir": "runs/evaluation/m3gnet/best_model_endpoint_disjoint_5fold/average_voltage",
+  "pbera_run_dir": "runs/m3gnet/residual_correction/endpoint_disjoint_5fold/average_voltage",
+  "out_dir": "reports/screening/voltage_decision/m3gnet_endpoint_disjoint",
+  "split_name": "endpoint_disjoint",
+  "methods": "formula,direct,pbera",
+  "thresholds": "3.0,3.5,4.0,4.5",
+  "windows": "2.0:4.5,2.5:4.5,3.0:4.5,3.0:5.0",
+  "energy_kind": "formation_energy_per_atom",
+  "ion_reference_source": "mp_entry",
+  "batch_size": 1024,
+  "device": "cuda"
+}

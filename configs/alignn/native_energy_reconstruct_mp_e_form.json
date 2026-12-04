@@ -1,0 +1,14 @@
+{
+  "backbone": "alignn",
+  "pairs": "data/eform/battery_endpoint_pairs_eform.jsonl",
+  "endpoint_jsonl": "data/eform/endpoint_structures.jsonl",
+  "out_dir": "runs/alignn/native_energy_reconstruct_mp_e_form",
+  "energy_cache": "data/alignn/endpoint_native_eform_energy.npz",
+  "energy_kind": "formation_energy_per_atom",
+  "ion_reference_source": "mp_entry",
+  "official_root": "external/alignn",
+  "model_name": "mp_e_form_alignn",
+  "cutoff": 8.0,
+  "max_neighbors": 12,
+  "device": "cuda"
+}

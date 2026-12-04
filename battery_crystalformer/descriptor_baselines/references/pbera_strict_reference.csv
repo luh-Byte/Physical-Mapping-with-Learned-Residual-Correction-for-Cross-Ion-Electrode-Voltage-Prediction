@@ -1,0 +1,5 @@
+method,feature_source,group_formula_mae_macro,endpoint_disjoint_mae_macro,framework_disjoint_mae_macro,chemsys_disjoint_mae_macro,leave_one_ion_out_mae_macro,leave_one_ion_out_mae_micro,source
+Crystalformer-PBERA,endpoint + formula residual,0.1928,0.1973,0.2006,0.2027,0.1820,,manuscript
+CHGNet-PBERA,endpoint + formula residual,0.1853,0.1871,0.1937,0.2009,0.1857,,manuscript
+ALIGNN-PBERA,endpoint + formula residual,0.2247,0.2321,0.2350,0.2382,0.2081,,manuscript
+M3GNet-PBERA,endpoint + formula residual,0.2515,0.2591,0.2694,0.2794,0.2523,,manuscript

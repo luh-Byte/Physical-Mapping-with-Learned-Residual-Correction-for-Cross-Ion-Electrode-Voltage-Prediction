@@ -1,0 +1,62 @@
+[project]
+name = "batteryprediction"
+version = "0.1.0"
+description = "Physical mapping with a learned residual correction (PBERA) for cross-ion electrode voltage prediction."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "mp-api",
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "pydantic",
+    "pymatgen",
+    "rich",
+    "scikit-learn",
+    "scipy",
+    "tqdm",
+    "matplotlib",
+    "torch==2.2.2",
+    "torch-geometric",
+    "torch-sparse",
+    "torch-scatter",
+]
+
+[project.optional-dependencies]
+alignn = [
+    "alignn",
+    "dgl",
+    "jarvis-tools",
+    "requests",
+]
+m3gnet = [
+    "matgl",
+    "dgl",
+    "huggingface-hub",
+]
+matformer = [
+    "jarvis-tools",
+    "pydantic-settings",
+]
+chgnet = [
+    "chgnet",
+]
+
+[project.scripts]
+battery-download-mp = "battery_crystalformer.data_download.mp_battery:main"
+battery-eda-mp = "battery_crystalformer.data_download.eda:main"
+battery-build-pairs = "battery_crystalformer.data_download.pair_data:main"
+battery-cache-crystalformer = "battery_crystalformer.cache_crystalformer_embeddings:main"
+battery-cache-alignn = "battery_crystalformer.cache_alignn_endpoint_embeddings:main"
+battery-cache-chgnet = "battery_crystalformer.cache_chgnet_endpoint_embeddings:main"
+battery-cache-m3gnet = "battery_crystalformer.cache_m3gnet_endpoint_embeddings:main"
+battery-cache-matformer = "battery_crystalformer.cache_matformer_endpoint_embeddings:main"
+battery-build-eform-pairs = "battery_crystalformer.data_download.eform_data:main"
+battery-describe-targets = "battery_crystalformer.describe_targets:main"
+battery-analyze-voltage-errors = "battery_crystalformer.analyze_voltage_errors:main"
+battery-train-single-task = "battery_crystalformer.train_single_task:main"
+battery-train-residual-correction = "battery_crystalformer.train_residual_correction:main"
+battery-eval-make-splits = "battery_crystalformer.evaluation.make_splits:main"
+battery-eval-run = "battery_crystalformer.evaluation.evaluate_model:main"
+battery-eval-native-energy = "battery_crystalformer.evaluation.native_energy_reconstruct:main"

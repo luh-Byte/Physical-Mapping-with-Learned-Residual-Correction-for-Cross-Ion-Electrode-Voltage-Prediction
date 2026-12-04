@@ -1,0 +1,14 @@
+{
+  "backbone": "crystalformer",
+  "pairs": "data/eform/battery_endpoint_pairs_eform.jsonl",
+  "endpoint_jsonl": "data/eform/endpoint_structures.jsonl",
+  "out_dir": "runs/crystalformer/native_energy_reconstruct",
+  "energy_cache": "data/crystalformer/endpoint_native_eform_energy.npz",
+  "energy_kind": "formation_energy_per_atom",
+  "official_root": "external/crystalformer",
+  "param_file": "external/crystalformer/params/latticeformer/default.json",
+  "checkpoint": "external/crystalformer/weights/megnet-e_form-layer4.ckpt",
+  "batch_size": 1,
+  "device": "cuda",
+  "no_cuda_code": true
+}

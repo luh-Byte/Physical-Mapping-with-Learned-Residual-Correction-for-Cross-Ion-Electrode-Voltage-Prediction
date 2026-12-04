@@ -1,0 +1,14 @@
+{
+  "backbone": "matformer",
+  "pairs": "data/eform/battery_endpoint_pairs_eform.jsonl",
+  "endpoint_jsonl": "data/eform/endpoint_structures.jsonl",
+  "out_dir": "runs/matformer/native_energy_reconstruct_mp_formation",
+  "energy_cache": "data/matformer/endpoint_native_eform_energy.npz",
+  "energy_kind": "formation_energy_per_atom",
+  "ion_reference_source": "mp_entry",
+  "official_root": "external/matformer",
+  "checkpoint": "external/matformer/weights/REPLACE_WITH_MATFORMER_MP_FORMATION_CHECKPOINT.pt",
+  "output_mean": 0.0,
+  "output_std": 1.0,
+  "device": "cuda"
+}

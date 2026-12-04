@@ -1,0 +1,88 @@
+# ===== Local secrets =====
+.env
+.env.*
+!.env.example
+
+# ===== Python caches and virtual environments =====
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# ===== Runs and generated artifacts (not shipped) =====
+/runs/
+/outputs/
+/analysis/
+/reports/
+/tmp/
+/tmp_structures/
+/weights/
+
+# ===== Data: raw downloads and processed intermediates are regenerated =====
+/data/raw/
+/data/processed/
+# Interrupted / partial embedding caches
+data/**/*.partial.npz
+# Duplicate structure snapshots (same content as the kept endpoint_structures.jsonl)
+/data/eform/endpoint_structures_mp_summary.jsonl
+/data/crystalformer/endpoint_structures.jsonl
+# One-time download record; carries legacy machine absolute paths and is not read at runtime.
+/data/meta/download_meta.json
+
+# ===== Vendored third-party source and pretrained weights =====
+# Fetch third-party backbones and weights following the README; do not vendor them.
+/external/
+
+# ===== Paper drafts and rendered deliverables =====
+/对话输出/
+/paper/
+
+# Vector figure sources stay with the manuscript; repository ships PNG previews only.
+/figures/**/*.pdf
+/figures/**/*.svg
+
+# ===== Personal notes and local AI-tooling configuration =====
+/实验记录.md
+/实验结果.md
+/原理.md
+/后续计划.md
+/数据分析.md
+/AGENTS.md
+/Claude.md
+/AI-Prohibitions.md
+/reasonix.toml
+
+# ===== Placeholder / one-off exploratory scripts =====
+/main.py
+/vis.py
+
+# ===== Model weights and scientific data binaries not shipped =====
+*.cif
+*.parquet
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.zip
+# Note: *.npz / *.npy embedding and energy caches under data/ ARE tracked in
+# the full data snapshot; keep them out of this exclusion list.
+
+# ===== Logs and transient files =====
+*.log
+*.tmp
+*.bak
+*.part
+*.progress
+*.incomplete
+
+# ===== IDE and OS files =====
+.idea/
+.vscode/
+.codegraph/
+.DS_Store
+Thumbs.db

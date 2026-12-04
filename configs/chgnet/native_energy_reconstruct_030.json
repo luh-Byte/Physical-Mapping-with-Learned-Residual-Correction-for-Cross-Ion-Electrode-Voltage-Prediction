@@ -1,0 +1,12 @@
+{
+  "backbone": "chgnet",
+  "pairs": "data/eform/battery_endpoint_pairs_eform.jsonl",
+  "endpoint_jsonl": "data/eform/endpoint_structures.jsonl",
+  "out_dir": "runs/chgnet/native_energy_reconstruct_030",
+  "energy_cache": "data/chgnet/endpoint_native_energy_030.npz",
+  "energy_kind": "total_energy_per_atom",
+  "ion_reference_source": "mp_entry",
+  "official_root": "external/chgnet",
+  "model_name": "0.3.0",
+  "device": "cuda"
+}
